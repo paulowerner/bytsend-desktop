@@ -1,10 +1,10 @@
-# BytSend — leitor de e-mail gratuito
-
-Downloads oficiais do **BytSend** para computador: Windows, macOS e Linux.
-
-👉 **Baixe pela página oficial:** https://bytsend.com/cliente-de-email
-
-Ou direto pelas [Releases](https://github.com/paulowerner/bytsend-desktop/releases/latest).
+<p align="center">
+  <img src="assets/icon.png" width="128" alt="BytSend">
+</p>
+<h1 align="center">BytSend</h1>
+<p align="center"><b>Leitor de e-mail gratuito para Windows, macOS e Linux</b><br>Sem anúncios · sem assinatura · seus e-mails ficam no seu computador</p>
+<p align="center"><a href="https://bytsend.com/cliente-de-email"><b>⬇ Baixar na página oficial</b></a> · <a href="https://github.com/paulowerner/bytsend-desktop/releases/latest">Versão mais recente</a></p>
+<p align="center"><img src="assets/tela.webp" width="820" alt="Caixa de entrada do BytSend"></p>
 
 ## Linux
 
