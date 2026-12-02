@@ -6,6 +6,8 @@
 <p align="center"><a href="https://bytsend.com/cliente-de-email"><b>⬇ Baixar na página oficial</b></a> · <a href="https://github.com/paulowerner/bytsend-desktop/releases/latest">Versão mais recente</a></p>
 <p align="center"><img src="assets/tela.webp" width="820" alt="Caixa de entrada do BytSend"></p>
 
+> ✅ **Grátis de verdade.** Os instaladores ficam neste repositório público. Use à vontade, em casa ou na sua empresa — sem anúncios, sem assinatura e sem limite de contas.
+
 ## Linux
 
 | Sistema | Arquivo |
