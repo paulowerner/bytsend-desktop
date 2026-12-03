@@ -8,6 +8,58 @@
 
 > ✅ **Grátis de verdade.** Os instaladores ficam neste repositório público. Use à vontade, em casa ou na sua empresa — sem anúncios, sem assinatura e sem limite de contas.
 
+## Recursos
+
+### Contas e conexão
+- **Todas as contas num só lugar**: Gmail e Google Workspace (senha de app), iCloud, Yahoo, UOL, Zoho, domínio próprio (Hostinger, Locaweb, cPanel…) e qualquer IMAP/SMTP.
+- **Configuração automática, como o Thunderbird**: lê a autoconfiguração do seu domínio, os registros SRV e MX e testa as portas sozinho (993/143 · 465/587). Se precisar, tem o modo manual.
+- Configurações › Contas mostra servidor, porta e segurança de entrada e envio, com **Testar e salvar** e **Remover conta**.
+- Cada conta com **ícone e cor** na barra lateral.
+
+### Caixa de entrada
+- A caixa **aparece na hora** ao abrir (cópia local criptografada) e é atualizada em seguida.
+- **Entrada e Spam verificados a cada 20 s**; todas as pastas a cada 3 min; botão **Verificar agora**.
+- **Avisos** de e-mail novo (no app e do sistema), inclusive **“Novo em Financeiro”** quando uma regra manda direto para uma pasta.
+- **Contador de não lidos** em todas as pastas; o mais novo sempre em primeiro.
+- **Pesquisa** em todas as contas (sem diferença de acentos), com **X** para limpar.
+- **Favoritos ⭐** (sincronizado com a estrela do Gmail).
+
+### Anti-spam e regras
+- **Marcar como spam** um e-mail, **o remetente** ou **o domínio inteiro (lista negra)** — vale para os antigos e para os novos.
+- **Não é spam**: traz de volta todos os e-mails daquele remetente, **avisa o servidor** (marca `$NotJunk`, como Thunderbird/Outlook) e, daí em diante, o que o filtro do servidor jogar no Spam volta sozinho. Também dá para **confiar no domínio inteiro**.
+- **Regras de pastas**: “tudo deste remetente/domínio vai para Financeiro” — para os antigos e os novos.
+- Tudo acontece **no servidor**: mover, lido, estrela, lixeira e spam valem no celular e no webmail também.
+
+### Escrever e enviar
+- Respostas sugeridas de acordo com o conteúdo do e-mail.
+- **Anexos** (botão ou arrastar e soltar), com aviso de tamanho e de arquivos bloqueados pelos servidores.
+- **Verificação ortográfica** em vários idiomas ao mesmo tempo, com aviso antes de enviar.
+- **Estúdio de assinaturas**: 14 modelos profissionais, ícones, redes sociais, botão de ação, banner, foto ou logo. As imagens vão embutidas e aparecem no Gmail e no Outlook.
+
+### Ler, imprimir e guardar
+- Imagens externas **bloqueadas por padrão** (contra rastreamento), com “mostrar” e “sempre mostrar deste remetente”.
+- Alerta de **remetente falso** (SPF/DKIM/DMARC) e de anexos perigosos.
+- **Imprimir** e **Salvar em PDF** só a mensagem; **salvar o .eml** original.
+- **Lixeira** guarda por 30 dias.
+
+### Segurança e privacidade
+- **PIN de 4 dígitos** ou senha para abrir o app; bloqueio automático e espera crescente após erros.
+- **Pastas protegidas** com senha própria, diferente do PIN.
+- Senhas das contas no **cofre do sistema** (nunca em texto); login oficial Google/Microsoft preparado (OAuth + PKCE).
+- Sem anúncios, sem rastreamento, sem coleta de dados de uso.
+
+### Backup
+- Arquivo **.bytsend criptografado (AES-256)** com contas e senhas, regras, lista negra, pastas, agenda, tarefas, assinatura e configurações.
+- **Salvar no computador** ou **enviar para o seu e-mail**; **restaurar** no computador novo sem digitar as senhas de novo.
+
+### Organização
+- **Agenda** do mês com várias agendas.
+- **Tarefas** em lista, post-its ou quadro.
+- **3 temas** (Cinza, Azul, Grafite) + cor de destaque, densidade e tamanho do texto; **15 idiomas**.
+
+### Sempre atualizado
+- Avisa quando sai versão nova e **atualiza com um clique** (no Linux .deb, o sistema pede a sua senha).
+
 ## Linux
 
 | Sistema | Arquivo |
