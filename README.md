@@ -39,12 +39,20 @@
 ### Ler, imprimir e guardar
 - Imagens externas **bloqueadas por padrão** (contra rastreamento), com “mostrar” e “sempre mostrar deste remetente”.
 - Alerta de **remetente falso** (SPF/DKIM/DMARC) e de anexos perigosos.
-- **Imprimir** e **Salvar em PDF** só a mensagem; **salvar o .eml** original.
+- **Imprimir** e **Salvar em PDF** só a mensagem (sem impressora instalada, abre o PDF para imprimir ou salvar); **salvar o .eml** original.
 - **Lixeira** guarda por 30 dias.
 
-### Segurança e privacidade
-- **PIN de 4 dígitos** ou senha para abrir o app; bloqueio automático e espera crescente após erros.
-- **Pastas protegidas** com senha própria, diferente do PIN.
+### Senha para abrir o app
+- Ligue a senha e o BytSend pede um **PIN de 4 dígitos toda vez que abre** — sem jeito de pular.
+- **Bloqueio automático** quando você se afasta e **espera crescente** depois de senhas erradas.
+- Contas, senhas e mensagens ficam **criptografadas no computador**: quem sentar na sua máquina não vê nada.
+
+### Senha nas pastas (separada do PIN)
+- **Cada pasta pode ter a própria senha**, diferente do PIN do app — por exemplo Favoritos, Financeiro ou Clientes.
+- Mesmo com o app aberto, a pasta só abre com a senha dela; **some da busca** enquanto está trancada.
+- **Tranca de novo** quando o app bloqueia ou fecha.
+
+### Privacidade
 - Senhas das contas no **cofre do sistema** (nunca em texto); login oficial Google/Microsoft preparado (OAuth + PKCE).
 - Sem anúncios, sem rastreamento, sem coleta de dados de uso.
 
@@ -58,19 +66,32 @@
 - **3 temas** (Cinza, Azul, Grafite) + cor de destaque, densidade e tamanho do texto; **15 idiomas**.
 
 ### Sempre atualizado
-- Avisa quando sai versão nova e **atualiza com um clique** (no Linux .deb, o sistema pede a sua senha).
+- Avisa quando sai versão nova e **atualiza com um clique** (no Linux .deb e .rpm, o sistema pede a sua senha).
 
 ## Linux
 
 | Sistema | Arquivo |
 |---|---|
 | Ubuntu, Mint, Debian | `BytSend-amd64.deb` |
+| Fedora, Rocky, AlmaLinux, openSUSE | `BytSend-x86_64.rpm` |
 | Qualquer distribuição | `BytSend-x86_64.AppImage` |
 | Arquivo compactado | `BytSend-x64.tar.gz` |
 
+**Ubuntu, Linux Mint, Debian**
 ```sh
-wget -O bytsend.deb https://github.com/paulowerner/bytsend-desktop/releases/latest/download/BytSend-amd64.deb
-sudo apt install ./bytsend.deb
+wget -O /tmp/bytsend.deb https://github.com/paulowerner/bytsend-desktop/releases/latest/download/BytSend-amd64.deb
+sudo apt install /tmp/bytsend.deb
+```
+
+**Fedora, Rocky, AlmaLinux**
+```sh
+sudo dnf install https://github.com/paulowerner/bytsend-desktop/releases/latest/download/BytSend-x86_64.rpm
+```
+
+**openSUSE**
+```sh
+wget -O /tmp/bytsend.rpm https://github.com/paulowerner/bytsend-desktop/releases/latest/download/BytSend-x86_64.rpm
+sudo zypper install --allow-unsigned-rpm /tmp/bytsend.rpm
 ```
 
 Windows e macOS: em breve.
