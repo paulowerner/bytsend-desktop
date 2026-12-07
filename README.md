@@ -68,6 +68,15 @@
 ### Sempre atualizado
 - Avisa quando sai versão nova e **atualiza com um clique** (no Linux .deb e .rpm, o sistema pede a sua senha).
 
+## Windows
+
+| Sistema | Arquivo |
+|---|---|
+| Windows 10 / 11 (64 bits — maioria dos PCs) | [BytSend-Setup-x64.exe](https://github.com/paulowerner/bytsend-desktop/releases/latest/download/BytSend-Setup-x64.exe) |
+| Windows 10 / 11 (ARM64) | [BytSend-Setup-arm64.exe](https://github.com/paulowerner/bytsend-desktop/releases/latest/download/BytSend-Setup-arm64.exe) |
+
+Baixe o instalador e execute. O BytSend se atualiza sozinho quando sair uma versão nova.
+
 ## Linux
 
 | Sistema | Arquivo |
@@ -94,7 +103,7 @@ wget -O /tmp/bytsend.rpm https://github.com/paulowerner/bytsend-desktop/releases
 sudo zypper install --allow-unsigned-rpm /tmp/bytsend.rpm
 ```
 
-Windows e macOS: em breve.
+macOS: em breve.
 
 ---
 
